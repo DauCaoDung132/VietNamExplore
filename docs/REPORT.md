@@ -111,13 +111,13 @@ Nga developed and committed the Travel Tips page on `feature/tips`.
 
 - **Conflict.** [PR #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3) was opened from `feature/home`. Khanh's report at [`723a0e9`](https://github.com/DauCaoDung132/VietNamExplore/commit/723a0e9c633f74bbcfcf73a16111f8c59957a83c) and the report on `main` at [`dd3b58c`](https://github.com/DauCaoDung132/VietNamExplore/commit/dd3b58c03fc6775656f15934aa943332b5492861) both changed `docs/REPORT.md`. Merging `main` into the feature branch flagged that file as the only conflict.
 - **Resolution.** Kept Khanh's report structure from the current branch. Integrated Huy's Task 6 and Nga's contributions from `main`, plus Khang's Task 3 review and Cuisine checks from [PR #12](https://github.com/DauCaoDung132/VietNamExplore/pull/12). Staged the reconciled Markdown file and verified the evidence links.
-- **Evidence.** The first image records the same conflict during the earlier review. The second shows that the refreshed merge has no unmerged files.
+- **Evidence.** These screenshots show the report diff in the resolution commit and the merged pull request. No screenshot was captured while the conflict was active. [Resolution diff on GitHub](https://github.com/DauCaoDung132/VietNamExplore/commit/c08ce49854c3afdbbe5a479f15f6d415e3a8ef3c#diff-fdbeb41994bada20e0863ad854d8fd6ae71851a3b234ab00850f411f5cbae072) · [PR #3 on GitHub](https://github.com/DauCaoDung132/VietNamExplore/pull/3).
 
-  ![Before: Git conflict markers in docs/REPORT.md](images/tv3-pr3-conflict.png)
+  ![GitHub diff for Task 4 in docs/REPORT.md at the resolution commit](images/pr3-report-diff-github.jpg)
 
-  ![After: staged report and successful link checks](images/tv3-pr3-resolved.png)
+  ![GitHub showing PR #3 merged into main](images/pr3-merged-github.jpg)
 
-- **Result.** The six pages and 136 internal references passed the link checker on the integrated branch. [PR #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3) is ready for the team to verify the updated report before merging.
+- **Result.** The six pages and 136 internal references passed the link checker on the integrated branch. PR #3 merged into `main` at [`2ad6846`](https://github.com/DauCaoDung132/VietNamExplore/commit/2ad684684e4ddcf954cd0db6c796349cc16bec3f).
 
 ---
 
