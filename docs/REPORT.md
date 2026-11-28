@@ -25,7 +25,7 @@ The website consists of **06 interconnected HTML pages** built with semantic HTM
 
 ### Project Links
 - **GitHub Repository**: [https://github.com/DauCaoDung132/VietNamExplore](https://github.com/DauCaoDung132/VietNamExplore)
-- **GitHub Pages (Published Website)**: [https://daucaodung132.github.io/VietNamExplore/](https://daucaodung132.github.io/VietNamExplore/) *(Thành viên 6 xác nhận lại đường dẫn sau khi hoàn tất Task 6 rồi xóa ghi chú này)*
+- **GitHub Pages** — Deployment pending. The [planned site URL](https://daucaodung132.github.io/VietNamExplore/) is listed for release verification.
 
 ![VietNamExplore Home Page](images/home-page.jpg)
 
@@ -36,115 +36,138 @@ The website consists of **06 interconnected HTML pages** built with semantic HTM
 | Member | Assigned Tasks | Contributions | Evidence |
 | :--- | :--- | :--- | :--- |
 | **Nguyễn Nhật Thùy Khanh**<br>(`Yuru2812` / `Yu`) | Task 1, Task 2, Task 3, Task 7 | Built the shared base stylesheet `assets/css/style.css` and layout documentation `docs/DESIGN_GUIDE.md`; created 3 watercolor banner illustrations and implemented the Home page (`index.html`, `assets/css/home.css`, `assets/js/home.js`) with an animated 3-slide carousel and responsive layout; initialized `docs/REPORT.md` and authored the Project Overview section. | Branch: [`feature/home`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/home)<br>Commits: [`a2aeed3`](https://github.com/DauCaoDung132/VietNamExplore/commit/a2aeed33611537636908d3b9c328fb80d8834a91), [`1e338e4`](https://github.com/DauCaoDung132/VietNamExplore/commit/1e338e4c871ce925bad995d579e2666fc870c6e7), [`d340845`](https://github.com/DauCaoDung132/VietNamExplore/commit/d340845c3e1031a780f3146f8be5493511e69334), [`aecfae2`](https://github.com/DauCaoDung132/VietNamExplore/commit/aecfae29b7880ac53465b170d94534f42c16c596), [`7de83e3`](https://github.com/DauCaoDung132/VietNamExplore/commit/7de83e3e897bd3d9d61caa8ac3886d6a351134ae)<br>PRs: [PR #2](https://github.com/DauCaoDung132/VietNamExplore/pull/2), [PR #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3) |
-| **Đậu Cao Dũng**<br>(`DauCaoDung132`) | Task 1, Task 2, Task 3, Task 4, Task 7 | Initialized the GitHub repository, directory structure, `README.md`, `.gitignore`, and `CHANGELOG.md`; `[Thành viên 2 tự cập nhật thêm các phần việc đã hoàn thành (destinations.html, Task 2, Task 4)]` | Branch: `[Điền link branch]`<br>Commits: `[Điền tối thiểu 3 link commits]`<br>PR / Review: `[Điền link PR & minh chứng conflict khi có]` |
-| **Nguyễn Diệp Vĩnh Khang**<br>(`KhangNguyendotcpp` / `Khangnguyendotcpp`) | Task 1, Task 2, Task 3, Task 4, Task 7 | Developed the Cuisine page (`food.html`, `assets/css/food.css`, `assets/js/food.js`) featuring 6 regional dishes and interactive region filtering; `[Thành viên 3 tự cập nhật thêm tiến độ review PR, xử lý conflict và báo cáo Task 3–4 khi hoàn thành]` | Branch: [`feature/food`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/food)<br>Commits: [`0dec74f`](https://github.com/DauCaoDung132/VietNamExplore/commit/0dec74f4350361953ba46d4710a4e68ccaf6fb42), [`0fcc56a`](https://github.com/DauCaoDung132/VietNamExplore/commit/0fcc56a7398ed4eec35b7528f4be79e5167fce0e), [`521d862`](https://github.com/DauCaoDung132/VietNamExplore/commit/521d862578287fbd16b7d42af77e028d574078e5)<br>PR: [PR #1](https://github.com/DauCaoDung132/VietNamExplore/pull/1)<br>`[Bổ sung link review & minh chứng conflict khi có]` |
-| **Nguyễn Phi Bảo Bình**<br>(`npbbinh2511-arch` / `NGUYEN PHI BAO BINH`) | Task 1, Task 2, Task 3, Task 5, Task 7 | Developed the Culture page (`culture.html`, `assets/css/culture.css`, `assets/js/culture.js`) covering festivals, traditional attire, and customs with interactive toggles; `[Thành viên 4 tự cập nhật thêm phần thực hành Task 5 khi hoàn thành]` | Branch: [`feature/culture`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/culture)<br>Commits: [`b785236`](https://github.com/DauCaoDung132/VietNamExplore/commit/b7852364e34e891033cb8e41e4bb1eb47fc0fac8), [`4870437`](https://github.com/DauCaoDung132/VietNamExplore/commit/4870437167e8203e6dca54333a023dbc25466b1c), [`2bcc791`](https://github.com/DauCaoDung132/VietNamExplore/commit/2bcc791ac1858584e0f1a3ccf2cfda4102540e3c)<br>PR: [PR #4](https://github.com/DauCaoDung132/VietNamExplore/pull/4)<br>`[Bổ sung minh chứng Task 5 khi có]` |
-| **Trương Cẩm Tú Nga**<br>(`tunnnga2605-png`) | Task 1, Task 2, Task 3, Task 5, Task 7 | Developed the Travel Tips page (`tips.html`, `assets/css/tips.css`, `assets/js/tips.js`) with an interactive packing checklist; `[Thành viên 5 tự cập nhật thêm phần git revert và kiểm thử liên kết khi hoàn thành]` | Branch: [`feature/tips`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/tips)<br>Commits: [`bb92a39`](https://github.com/DauCaoDung132/VietNamExplore/commit/bb92a3951dfbc81acdf8cb358c80c0d3f5ec437c), [`c1981c6`](https://github.com/DauCaoDung132/VietNamExplore/commit/c1981c6e64d28ab72c355f445175e74f1ddb22d6), [`b3a583a`](https://github.com/DauCaoDung132/VietNamExplore/commit/b3a583aadcc01ed3765012b7aa7de7c459c34ef0)<br>PR: [PR #5](https://github.com/DauCaoDung132/VietNamExplore/pull/5)<br>`[Bổ sung minh chứng revert & kiểm thử khi có]` |
-| **Nguyễn Minh Huy**<br>(`nmhuy1211` / `Minh Huy`) | Task 1, Task 2, Task 3, Task 6, Task 7 | `[Thành viên 6 tự cập nhật phần công việc đã hoàn thành (about.html, release v1.0.0, GitHub Pages, Task 6)]` | Branch: `[Điền link branch]`<br>Commits: `[Điền tối thiểu 3 link commits]`<br>PR / Release: `[Điền link PR & tag v1.0.0]` |
+| **Đậu Cao Dũng**<br>(`DauCaoDung132`) | Task 1, Task 2, Task 3, Task 4, Task 7 | Initialized the repository and built the Destinations page, including its responsive layout, slideshow, regional filtering, search and location details. | Branches — [`feature/destinations-html`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-html), [`feature/destinations-css`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-css), [`feature/destinations-js`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-js)<br>Commits — [`56081cb`](https://github.com/DauCaoDung132/VietNamExplore/commit/56081cb7b242affd4e6a27952d9838f08aa24d4a), [`8d3b949`](https://github.com/DauCaoDung132/VietNamExplore/commit/8d3b94987d96a1ab70a7ed4dc288a6aad20f928c), [`cb345a3`](https://github.com/DauCaoDung132/VietNamExplore/commit/cb345a3cc68ad61b111f41ff00ee4739ed49afe9)<br>PRs — [PR #9](https://github.com/DauCaoDung132/VietNamExplore/pull/9), [PR #10](https://github.com/DauCaoDung132/VietNamExplore/pull/10), [PR #11](https://github.com/DauCaoDung132/VietNamExplore/pull/11) |
+| **Nguyễn Diệp Vĩnh Khang**<br>(`KhangNguyendotcpp`) | Task 1, Task 2, Task 3, Task 4, Task 7 | Built and tested the Cuisine page, reviewed the Home slideshow and resolved the report conflict on PR #3. | Branch — [`feature/food`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/food)<br>Commits — [`0dec74f`](https://github.com/DauCaoDung132/VietNamExplore/commit/0dec74f4350361953ba46d4710a4e68ccaf6fb42), [`0fcc56a`](https://github.com/DauCaoDung132/VietNamExplore/commit/0fcc56a7398ed4eec35b7528f4be79e5167fce0e), [`521d862`](https://github.com/DauCaoDung132/VietNamExplore/commit/521d862578287fbd16b7d42af77e028d574078e5)<br>Evidence — [PR #8](https://github.com/DauCaoDung132/VietNamExplore/pull/8), [slideshow retest](https://github.com/DauCaoDung132/VietNamExplore/pull/3#pullrequestreview-6083871232), [conflict evidence](#task-4-resolving-a-merge-conflict) |
+| **Nguyễn Phi Bảo Bình**<br>(`npbbinh2511-arch` / `NGUYEN PHI BAO BINH`) | Task 1, Task 2, Task 3, Task 5, Task 7 | Developed the Culture page (`culture.html`, `assets/css/culture.css`, `assets/js/culture.js`) covering festivals, traditional attire, and customs with interactive toggles; created the deliberate broken navigation link for the revert exercise | Branch: [`feature/culture`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/culture)<br>Commits: [`b785236`](https://github.com/DauCaoDung132/VietNamExplore/commit/b7852364e34e891033cb8e41e4bb1eb47fc0fac8), [`4870437`](https://github.com/DauCaoDung132/VietNamExplore/commit/4870437167e8203e6dca54333a023dbc25466b1c), [`2bcc791`](https://github.com/DauCaoDung132/VietNamExplore/commit/2bcc791ac1858584e0f1a3ccf2cfda4102540e3c)<br>PR: [PR #4](https://github.com/DauCaoDung132/VietNamExplore/pull/4)<br>Task 5 — [`2bcc791`](https://github.com/DauCaoDung132/VietNamExplore/commit/2bcc791ac1858584e0f1a3ccf2cfda4102540e3c) |
+| **Trương Cẩm Tú Nga** (`tunnnga2605-png`, 25127427) | Tasks 1, 2, 3, 5, 7 | Xây dựng trang Kinh nghiệm du lịch (`tips.html`, `assets/css/tips.css`, `assets/js/tips.js`, 4 ảnh minh họa trong `assets/images/tips/`); review code PR #4; thực hiện `git revert` khôi phục liên kết lỗi cho Task 5; kiểm thử chức năng và liên kết. | Branch [`feature/tips`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/tips); PR [#5](https://github.com/DauCaoDung132/VietNamExplore/pull/5) (commits `bb92a39`, `c1981c6`, `b3a583a`); review PR [#4](https://github.com/DauCaoDung132/VietNamExplore/pull/4); revert commit [`8fa3911`](https://github.com/DauCaoDung132/VietNamExplore/commit/8fa3911). |
+| **Nguyễn Minh Huy**<br>(`nmhuy1211`) | Task 1, Task 2, Task 3, Task 6, Task 7 | Built the About page, prepared the release documentation and link checker, and reviewed the Destinations PRs. | Branch — [`feature/introduction`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/introduction)<br>Commits — [`cb39ba9`](https://github.com/DauCaoDung132/VietNamExplore/commit/cb39ba992880be9c8cdfa2da8b58ed28ae70af3c), [`e5d2610`](https://github.com/DauCaoDung132/VietNamExplore/commit/e5d2610), [`80d0120`](https://github.com/DauCaoDung132/VietNamExplore/commit/80d012051702b765fa537d21f2322a26f7828220)<br>Evidence — [PR #6](https://github.com/DauCaoDung132/VietNamExplore/pull/6), [Destinations review](https://github.com/DauCaoDung132/VietNamExplore/pull/11#pullrequestreview-6088776777) |
 
 ---
 
 ## 3. Implementation and Evidence
 
 ### Task 1. Setting Up the Repository and Managing Commits
-
 - **Work completed**:
   - Created the `VietNamExplore` GitHub repository and initialized the project structure (`assets/css/`, `assets/js/`, `assets/images/`, `docs/images/`), core documentation files (`README.md`, `.gitignore`, `CHANGELOG.md`), and initial HTML files.
   - Established shared UI conventions in `assets/css/style.css` and `docs/DESIGN_GUIDE.md` so all team members could build consistent pages.
-  - Configured individual Git identities (`git config user.name`, `git config user.email`) and practiced tracking changes with `git status`, `git add`, `git commit`, `git log`, `git diff`, `git show`, and `git push`, with each member making at least 3 meaningful commits.
+  - Configured individual Git identities (`git config user.name`, `git config user.email`) and tracked changes with `git status`, `git add`, `git commit`, `git log`, `git diff`, `git show`, and `git push`.
+- **Thành viên 5 — Trương Cẩm Tú Nga (`tunnnga2605-png`):** Đã cấu hình Git identity cá nhân, clone repository và thực hiện các meaningful commits xây dựng trang `tips.html` (`bb92a39`), `assets/css/tips.css` (`c1981c6`), `assets/js/tips.js` (`b3a583a`) cùng các commit bổ sung ảnh minh họa theo góp ý review.
 - **Evidence**:
   - Core repository files: [`README.md`](../README.md), [`.gitignore`](../.gitignore), [`CHANGELOG.md`](../CHANGELOG.md), [`docs/DESIGN_GUIDE.md`](DESIGN_GUIDE.md).
   - Full repository commit log: [Commit History — VietNamExplore](https://github.com/DauCaoDung132/VietNamExplore/commits/main).
   - Terminal output showing commit history (`git log --oneline -n 6`):
     ![Git Commit Log Output](images/task1-git-log.png)
 - **Result**:
-  - The repository is cleanly structured and ignores unnecessary OS/editor files via `.gitignore`. All 6 members contributed at least 3 meaningful commits each (exceeding the minimum 18 individual commits required for the team).
+  - The repository is cleanly structured and ignores unnecessary OS/editor files via `.gitignore`. The Team Contributions table links the implementation evidence for all six members.
 
 ---
 
 ### Task 2. Working with Branches
-*(Phụ trách tổng hợp: **Thành viên 2 — Đậu Cao Dũng**)*
+*(Responsible member: **Member 2 — Đậu Cao Dũng**)*
 
-- **Work completed**:
-  - `[Thành viên 2 viết bằng tiếng Anh: Mô tả việc mỗi thành viên clone repo và phát triển trang của mình trên feature branch riêng (feature/home, feature/destinations, feature/food, feature/culture, feature/tips, feature/about), không code trực tiếp trên main.]`
-- **Evidence**:
-  - Active and merged branches on GitHub: [Branches — VietNamExplore](https://github.com/DauCaoDung132/VietNamExplore/branches).
-  - `[Thành viên 2 liệt kê tên các feature branches của cả 6 thành viên và chèn ảnh chụp sơ đồ nhánh từ docs/images/...]`
-- **Result**:
-  - `[Thành viên 2 ghi kết quả bằng tiếng Anh: Nhóm tạo >= 6 feature branches độc lập, giữ nhánh main ổn định trong suốt quá trình phát triển.]`
+The team used feature branches for each page and submitted changes through pull requests. The Destinations work used three branches for HTML, CSS and JavaScript.
+
+| Work | Feature branch |
+| :--- | :--- |
+| Home | [`feature/home`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/home) |
+| Destinations | [`feature/destinations-html`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-html), [`feature/destinations-css`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-css), [`feature/destinations-js`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-js) |
+| Cuisine | [`feature/food`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/food) |
+| Culture | [`feature/culture`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/culture) |
+| Travel Tips | [`feature/tips`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/tips) |
+| About | [`feature/introduction`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/introduction) |
+
+Nga developed and committed the Travel Tips page on `feature/tips`.
+
+![Travel Tips branch and commit history](images/member5-git-log.png)
 
 ---
 
 ### Task 3. Collaborating with Pull Requests
-*(Phụ trách tổng hợp: **Thành viên 3 — Nguyễn Diệp Vĩnh Khang**)*
+*(Responsible member: **Member 3 — Nguyễn Diệp Vĩnh Khang**)*
 
-- **Work completed**:
-  - `[Thành viên 3 viết bằng tiếng Anh: Mô tả quy trình mở Pull Request từ feature branch vào main kèm tiêu đề/mô tả rõ ràng, và quá trình các thành viên khác review code, để lại nhận xét trước khi merge.]`
-- **Evidence**:
-  - Pull Requests list on GitHub: [Pull Requests — VietNamExplore](https://github.com/DauCaoDung132/VietNamExplore/pulls?q=is%3Apr).
-  - Pull Requests created by the team:
-    - [PR #1 — Cuisine Page (`feature/food`)](https://github.com/DauCaoDung132/VietNamExplore/pull/1)
-    - [PR #2 — Shared Base Styles & Layout Guide (`feature/home`)](https://github.com/DauCaoDung132/VietNamExplore/pull/2)
-    - [PR #3 — Home Page & Interactive Slideshow (`feature/home`)](https://github.com/DauCaoDung132/VietNamExplore/pull/3)
-    - [PR #4 — Culture Page (`feature/culture`)](https://github.com/DauCaoDung132/VietNamExplore/pull/4)
-    - [PR #5 — Travel Tips Page (`feature/tips`)](https://github.com/DauCaoDung132/VietNamExplore/pull/5)
-    - `[Thành viên 3 bổ sung thêm PR của TV2, TV6 và chèn ảnh chụp màn hình phần bình luận review trong docs/images/...]`
-- **Result**:
-  - `[Thành viên 3 ghi kết quả bằng tiếng Anh: Hoàn thành >= 4 merged Pull Requests với >= 3 PR được review; cả 6 thành viên đều tham gia tạo hoặc review PR bằng tài khoản cá nhân.]`
+- **Page PRs.** Every member opened a PR from their feature branch. [Home #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3), [Destinations #9](https://github.com/DauCaoDung132/VietNamExplore/pull/9), [Cuisine #8](https://github.com/DauCaoDung132/VietNamExplore/pull/8), [Culture #4](https://github.com/DauCaoDung132/VietNamExplore/pull/4), [Travel Tips #5](https://github.com/DauCaoDung132/VietNamExplore/pull/5), [About #6](https://github.com/DauCaoDung132/VietNamExplore/pull/6).
+- **Cuisine PR.** [PR #8](https://github.com/DauCaoDung132/VietNamExplore/pull/8) replaced closed [PR #1](https://github.com/DauCaoDung132/VietNamExplore/pull/1) and merged `feature/food` into `main` at [`64504c5`](https://github.com/DauCaoDung132/VietNamExplore/commit/64504c590447c35781cbbff25d5a3dbd98e023fa). The three original implementation commits cover [HTML and content](https://github.com/DauCaoDung132/VietNamExplore/commit/0dec74f4350361953ba46d4710a4e68ccaf6fb42), [responsive CSS](https://github.com/DauCaoDung132/VietNamExplore/commit/0fcc56a7398ed4eec35b7528f4be79e5167fce0e), and the [JavaScript region filter](https://github.com/DauCaoDung132/VietNamExplore/commit/521d862578287fbd16b7d42af77e028d574078e5).
+- **Review before merge.** Khang requested changes on [Khanh's PR #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3#pullrequestreview-6063441754) after finding that autoplay restarted while keyboard focus was still inside the slideshow. Khanh fixed the separate hover and focus states in [`723a0e9`](https://github.com/DauCaoDung132/VietNamExplore/commit/723a0e9c633f74bbcfcf73a16111f8c59957a83c). Khang's [follow-up review](https://github.com/DauCaoDung132/VietNamExplore/pull/3#pullrequestreview-6083871232) records the passing browser retest and the report conflict found during that review.
+- **Destinations reviews.** Huy approved the [HTML PR #9](https://github.com/DauCaoDung132/VietNamExplore/pull/9#pullrequestreview-6088757287), [CSS PR #10](https://github.com/DauCaoDung132/VietNamExplore/pull/10#pullrequestreview-6088767372) and [JavaScript PR #11](https://github.com/DauCaoDung132/VietNamExplore/pull/11#pullrequestreview-6088776777) before their merges.
+- **Thành viên 5 — Trương Cẩm Tú Nga (`tunnnga2605-png`):**
+  - Tạo [PR #5](https://github.com/DauCaoDung132/VietNamExplore/pull/5) (`feature/tips` → `main`) có tiêu đề, mô tả triển khai và tiếp thu góp ý reviewer để bổ sung 4 ảnh minh họa cho trang `tips.html`.
+  - Tham gia review code và xác nhận gộp [PR #4](https://github.com/DauCaoDung132/VietNamExplore/pull/4) (`culture.html`, `assets/css/culture.css`, `assets/js/culture.js`) vào nhánh `main` bằng merge commit [`caf2cd1`](https://github.com/DauCaoDung132/VietNamExplore/commit/caf2cd1).
+  ![Pull Request #5 của Thành viên 5](images/member5-pr-created.png)
+  ![Minh chứng review PR #4 của Thành viên 5](images/member5-pr-review.png)
+- **Result.** As of 28 November 2026, nine PRs had merged into `main`. Five PRs had verified submitted reviews (#3, #4, #9, #10 and #11). Four of those reviewed PRs had already merged. [Pull request history](https://github.com/DauCaoDung132/VietNamExplore/pulls?q=is%3Apr).
+- **Slide material.** [PR and review evidence](MEMBER_3_REVIEW.html).
 
 ---
 
 ### Task 4. Resolving a Merge Conflict
-*(Phụ trách thực hiện & tổng hợp: **Thành viên 2 & Thành viên 3**)*
+*(PR author: **Nguyễn Nhật Thùy Khanh** · Reviewer and conflict resolution: **Nguyễn Diệp Vĩnh Khang**)*
 
-- **Work completed**:
-  - `[Thành viên 2 & 3 viết bằng tiếng Anh: Mô tả kịch bản tạo 2 nhánh feature/update-title-a và feature/update-title-b từ cùng một commit gốc, cùng sửa tiêu đề trong index.html khác nhau, merge nhánh A vào main rồi merge nhánh B để gây conflict và giải quyết conflict.]`
-- **Evidence**:
-  - `[Điền link 2 nhánh / PR gây conflict, commit giải quyết conflict và chèn ảnh chụp màn hình đoạn dấu <<<<<<< ======= >>>>>>> từ docs/images/...]`
-- **Result**:
-  - `[Ghi kết quả bằng tiếng Anh: Merge conflict được giải quyết thành công, trang index.html hoạt động ổn định và lịch sử Git ghi nhận đầy đủ quá trình merge.]`
+- **Conflict.** [PR #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3) was opened from `feature/home`. Khanh's report at [`723a0e9`](https://github.com/DauCaoDung132/VietNamExplore/commit/723a0e9c633f74bbcfcf73a16111f8c59957a83c) and the report on `main` at [`dd3b58c`](https://github.com/DauCaoDung132/VietNamExplore/commit/dd3b58c03fc6775656f15934aa943332b5492861) both changed `docs/REPORT.md`. Merging `main` into the feature branch flagged that file as the only conflict.
+- **Resolution.** Kept Khanh's report structure from the current branch. Integrated Huy's Task 6 and Nga's contributions from `main`, plus Khang's Task 3 review and Cuisine checks from [PR #12](https://github.com/DauCaoDung132/VietNamExplore/pull/12). Staged the reconciled Markdown file and verified the evidence links.
+- **Evidence.** The first image records the same conflict during the earlier review. The second shows that the refreshed merge has no unmerged files.
+
+  ![Before: Git conflict markers in docs/REPORT.md](images/tv3-pr3-conflict.png)
+
+  ![After: staged report and successful link checks](images/tv3-pr3-resolved.png)
+
+- **Result.** The six pages and 136 internal references passed the link checker on the integrated branch. [PR #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3) is ready for the team to verify the updated report before merging.
 
 ---
 
 ### Task 5. Reverting a Commit
-*(Phụ trách thực hiện & tổng hợp: **Thành viên 4 & Thành viên 5**)*
+*(Responsible members: **Member 4 — Nguyễn Phi Bảo Bình** & **Member 5 — Trương Cẩm Tú Nga**)*
 
 - **Work completed**:
-  - `[Thành viên 4 & 5 viết bằng tiếng Anh: Mô tả việc Thành viên 4 tạo một commit cố ý làm sai liên kết điều hướng, sau đó Thành viên 5 tìm mã hash của commit lỗi và dùng lệnh git revert để hoàn tác.]`
+  - **Tạo commit gây lỗi (Thành viên 4 — `npbbinh2511-arch`):** Trên nhánh [`feature/culture`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/culture) thuộc [PR #4](https://github.com/DauCaoDung132/VietNamExplore/pull/4), cố ý sửa liên kết điều hướng tại dòng 22 của `culture.html` từ `href="tips.html"` sang `href="tips-broken.html"` (commit `2bcc791`).
+  - **Xác định lỗi và hoàn tác (Thành viên 5 — `tunnnga2605-png`):** Chuyển sang nhánh `feature/culture`, dùng `git show 2bcc791` kiểm tra chính xác diff gây lỗi, mở `culture.html` tái hiện lỗi `ERR_FILE_NOT_FOUND` khi bấm mục **Kinh nghiệm**, sau đó chạy lệnh `git revert 2bcc791 --no-edit` để tạo commit hoàn tác an toàn `8fa3911` mà không ghi đè hay xóa lịch sử Git, rồi push lên GitHub.
+  - **Xác minh sau hoàn tác:** Kiểm tra lại bằng `git log -n 3 --oneline` và bấm lại mục **Kinh nghiệm** trên `culture.html` để xác nhận liên kết đã trỏ lại đúng `tips.html`.
 - **Evidence**:
-  - Faulty commit (broken navigation link): `[Điền mã hash & link commit lỗi của TV4]`
-  - Revert commit (`git revert`): `[Điền mã hash & link commit revert của TV5]`
-  - `[Chèn ảnh chụp màn hình kết quả kiểm thử liên kết 6 trang từ docs/images/...]`
+  - Pull Request thực hành: [PR #4 — feat: build culture page](https://github.com/DauCaoDung132/VietNamExplore/pull/4)
+  - Faulty commit (Thành viên 4): [`2bcc791`](https://github.com/DauCaoDung132/VietNamExplore/commit/2bcc791ac1858584e0f1a3ccf2cfda4102540e3c) — *Update navigation link in culture.html*
+  - Revert commit (Thành viên 5): [`8fa3911`](https://github.com/DauCaoDung132/VietNamExplore/commit/8fa3911) — *Revert "Update navigation link in culture.html"*
+  - Ảnh kiểm tra commit lỗi (`git show 2bcc791`):
+    ![Kiểm tra commit lỗi 2bcc791 bằng git show](images/member5-task5-show.png)
+  - Ảnh trình duyệt báo lỗi trước khi revert (`tips-broken.html` — `ERR_FILE_NOT_FOUND`):
+    ![Lỗi File not found khi bấm liên kết hỏng trước khi revert](images/member5-task5-broken.png)
+  - Ảnh thực thi lệnh `git revert` và lịch sử `git log`:
+    ![Thực hiện lệnh git revert và kiểm tra lịch sử commit](images/member5-task5-revert-log.png)
+  - Ảnh lịch sử commit trên GitHub PR #4 ghi nhận đủ cả commit lỗi và commit hoàn tác:
+    ![Lịch sử faulty commit và revert commit trên GitHub PR #4](images/member5-task5-github-revert.png)
 - **Result**:
-  - `[Ghi kết quả bằng tiếng Anh: Liên kết điều hướng được khôi phục chính xác trên cả 6 trang thông qua commit revert mà không viết lại lịch sử Git.]`
+  - Liên kết điều hướng mục **Kinh nghiệm** trong `culture.html` đã được khôi phục về `tips.html`, không còn lỗi `ERR_FILE_NOT_FOUND`.
+  - Lịch sử Git giữ nguyên vẹn cả commit gây lỗi (`2bcc791`) lẫn commit hoàn tác (`8fa3911`) từ hai tài khoản GitHub khác nhau theo đúng yêu cầu Task 5.
 
 ---
 
 ### Task 6. Preparing a Release and Deploying the Website
-*(Phụ trách thực hiện & tổng hợp: **Thành viên 6 — Nguyễn Minh Huy**)*
+*(Responsible member: **Member 6 — Nguyễn Minh Huy**)*
 
 - **Work completed**:
-  - `[Thành viên 6 viết bằng tiếng Anh: Mô tả việc cập nhật thông tin cuối cùng vào README.md và CHANGELOG.md, tạo và push tag v1.0.0, triển khai website qua GitHub Pages và kiểm tra đường dẫn công khai.]`
+  - Implemented `about.html`, `assets/css/about.css`, and `assets/js/about.js` with six member profiles, project/technology introduction, responsive layout, an interactive route map, and member-detail dialog with keyboard navigation.
+  - Updated `README.md` and `CHANGELOG.md`; added `tools/check_links.py` and the release/demo slides at `docs/RELEASE_DEMO.html`.
+  - Improved dialog accessibility by preserving focus when navigation reaches a disabled boundary button; non-HTML files in the dialog are shown as code labels rather than links.
 - **Evidence**:
-  - Release tag `v1.0.0`: [Tags — VietNamExplore](https://github.com/DauCaoDung132/VietNamExplore/tags)
-  - Release changelog: [`CHANGELOG.md`](../CHANGELOG.md)
-  - Published GitHub Pages URL: `[Điền link GitHub Pages hoạt động]`
-  - `[Chèn ảnh chụp màn hình trang GitHub Pages và tag v1.0.0 từ docs/images/...]`
-- **Result**:
-  - `[Ghi kết quả bằng tiếng Anh: Bản phát hành v1.0.0 được gắn tag trên GitHub và website tĩnh hoạt động đầy đủ trên GitHub Pages.]`
+  - Feature branch and merged PR: [`feature/introduction`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/introduction), [PR #6](https://github.com/DauCaoDung132/VietNamExplore/pull/6).
+  - Local checks: `node --check assets/js/about.js` and `git diff --check`.
+  - Browser check: focus remains inside the dialog at both navigation boundaries, Escape closes it, and only the HTML file is a link; CSS/JS files render as code.
+  - Screenshots for desktop/mobile and the open dialog still need to be added to `docs/images/`.
+- **Release status**:
+  - PR #6 has merged into `main`. As of 28 November 2026, no release tag `v1.0.0` was listed and GitHub Pages deployment was pending.
+  - The integrated branch passed the six-page local link check. Release and public URL evidence can be added after deployment.
 
 ---
 
 ### Task 7. Writing the Project Report
-*(Thực hiện: **Cả nhóm 6 thành viên** — xóa dòng ghi chú này sau khi hoàn tất)*
 
-- **Work completed**:
-  - Initialized `docs/REPORT.md` with the project overview, team contribution table, and structured implementation sections for Tasks 1–7.
-  - Each team member documented their individual tasks, commit links, Pull Request links, and supporting screenshots in `docs/images/`.
-  - Added a direct link to `docs/REPORT.md` in the root `README.md` file.
-- **Evidence**:
-  - Markdown report on GitHub: [`docs/REPORT.md`](REPORT.md)
-  - Supporting screenshots directory: [`docs/images/`](images/)
-  - Report-related commits (`>= 3 commits`): `[Điền link các commits cập nhật docs/REPORT.md của nhóm]`
-- **Result**:
-  - A complete, concise Markdown report hosted directly on GitHub documenting all 7 tasks and verified contributions from all 6 team members.
+The report follows Khanh's original Project Overview, Team Contributions and Tasks 1–7 structure. The combined report brings together the group contributions and evidence in [docs/images](images/). The root [README](../README.md) links here.
+
+Report commits include [`c73bb92`](https://github.com/DauCaoDung132/VietNamExplore/commit/c73bb92095d7d1b49b73efe5e550ef8d45c27f6c) (report overview), [`e5d2610`](https://github.com/DauCaoDung132/VietNamExplore/commit/e5d2610) (release demo materials), [`93231c5`](https://github.com/DauCaoDung132/VietNamExplore/commit/93231c529967e1003e27374a7aee18065113856d) (Member 5 evidence), and [`bcfc068`](https://github.com/DauCaoDung132/VietNamExplore/commit/bcfc06886cbbf30af7e60550102aa3e5cfe1118b) (Member 3 evidence).
+
+---
+
+## 4. Verification
+
+- **Full website.** `python tools/check_links.py` checked all six pages and 136 internal references with no errors on the integrated branch.
+- **Cuisine page (Member 3).** Chrome checks at 1440, 768 and 390 px verified the three-, two- and one-column layouts, seven local photos, and six navigation links pointing to repository files. Each region showed two expected dishes and updated the description and count. The “Tất cả” option restored all six dishes. Arrow-key selection worked and all six dishes remained readable with JavaScript disabled. [Desktop evidence](images/tv3-food-desktop.jpg) · [Mobile evidence](images/tv3-food-mobile.jpg).
+- **Travel Tips (Member 5).** [Desktop screenshot](images/member5-tips-desktop.png) · [Mobile screenshot](images/member5-tips-mobile.png).
+- **Deployment.** Public link verification remains pending until GitHub Pages is available.
