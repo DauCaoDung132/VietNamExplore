@@ -128,7 +128,7 @@ PRs #9, #10 and #11 were merged into `main` at `4af6d98`, `5b01077` and `b436b71
 ![Pr5 review](images/dung-pr5-review.png)
 
 - **Result.** As of 28 November 2026, ten PRs had merged into `main`. Five PRs had verified submitted reviews (#3, #4, #9, #10 and #11). All five of those reviewed PRs had merged. [Pull request history](https://github.com/DauCaoDung132/VietNamExplore/pulls?q=is%3Apr).
-- **Documentation PR.** [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was opened for the report revision; its merge conflict was resolved and pushed (see Task 4). The contributor confirmed that PR #14 was merged into `main`. The subsequent [PR #15](https://github.com/DauCaoDung132/VietNamExplore/pull/15) added conflict evidence and refined report formatting; its merge is recorded at [`1b80a43`](https://github.com/DauCaoDung132/VietNamExplore/commit/1b80a43).
+- **Documentation PR.** [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was opened for the report revision; its merge conflict was resolved and pushed (see Task 4). PR #14 merged into `main` at [`f8cc608`](https://github.com/DauCaoDung132/VietNamExplore/commit/f8cc608605a02a4452760d655c4592f9967f2559). The subsequent [PR #15](https://github.com/DauCaoDung132/VietNamExplore/pull/15) added conflict evidence and refined report formatting; its merge is recorded at [`1b80a43`](https://github.com/DauCaoDung132/VietNamExplore/commit/1b80a43).
 - **Slide material.** [PR and review evidence](MEMBER_3_REVIEW.html).
 
 ---
@@ -149,12 +149,12 @@ PRs #9, #10 and #11 were merged into `main` at `4af6d98`, `5b01077` and `b436b71
 
 ![Active report merge conflict in VS Code and terminal](images/dung-report-conflict-detected.png)
 
-- **Resolution:** After inspecting the incoming version with `git checkout --theirs -- docs/REPORT.md`, Đậu Cao Dũng selected the current report revision using `git checkout --ours -- docs/REPORT.md`, then staged the file with `git add docs/REPORT.md`. This retained the entire current report file, rather than manually combining both versions. Incoming-only report changes may therefore need separate reconciliation before final submission.
+- **Resolution:** After inspecting the incoming version with `git checkout --theirs -- docs/REPORT.md`, Đậu Cao Dũng selected the current report revision using `git checkout --ours -- docs/REPORT.md`, then staged the file with `git add docs/REPORT.md`. The resolution retained the current report file in full; changes exclusive to the incoming version were not incorporated by this operation.
 - **Result:** `git status` reported `All conflicts fixed but you are still merging`. On 29 November 2026 at 00:34:45 (UTC+07:00), the resolution was recorded in merge commit [`70d955b`](https://github.com/DauCaoDung132/VietNamExplore/commit/70d955bae357b2726050f315d61dd73de5a2bf24), with parents `ecc78f2` and `10f35a7`, and pushed to `origin/docs/report-update`. The terminal subsequently confirmed a clean working tree and an up-to-date tracking branch.
 
 ![Conflict resolution, merge commit and successful push](images/dung-report-conflict-resolved.png)
 
-*The screenshots demonstrate both an active conflict and its local resolution and push. The contributor confirmed the merge; these screenshots alone do not independently establish that [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was merged into `main`.*
+*The screenshots demonstrate both an active conflict and its local resolution and push. [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was merged into `main` in commit [`f8cc608`](https://github.com/DauCaoDung132/VietNamExplore/commit/f8cc608605a02a4452760d655c4592f9967f2559), as recorded in the Git log.*
 
 ---
 
@@ -233,7 +233,7 @@ The report follows Khanh's original Project Overview, Team Contributions and Tas
 
 Report commits include [`c73bb92`](https://github.com/DauCaoDung132/VietNamExplore/commit/c73bb92095d7d1b49b73efe5e550ef8d45c27f6c) (report overview), [`e5d2610`](https://github.com/DauCaoDung132/VietNamExplore/commit/e5d2610) (release demo materials), [`93231c5`](https://github.com/DauCaoDung132/VietNamExplore/commit/93231c529967e1003e27374a7aee18065113856d) — Travel Tips evidence, and [`bcfc068`](https://github.com/DauCaoDung132/VietNamExplore/commit/bcfc06886cbbf30af7e60550102aa3e5cfe1118b) — Cuisine evidence.
 
-On 28 November 2026, Đậu Cao Dũng committed an English report revision and 13 additional screenshots documenting his Destinations implementation and Git workflow. This was an individual contribution to the ongoing team report, not a final team release.
+On 28 November 2026, Đậu Cao Dũng committed an English report revision and 13 additional screenshots documenting his Destinations implementation and Git workflow.
 
 | Item | Recorded evidence |
 | :--- | :--- |
@@ -249,7 +249,7 @@ On 28 November 2026, Đậu Cao Dũng committed an English report revision and 1
 
 *Evidence: the terminal screenshot shows the staged diff summary, commit hash and author, successful push to GitHub, and clean working tree.*
 
-The report revision was submitted through [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) from `docs/report-update` to `main`. GitHub initially reported “Can't automatically merge.” The conflict was resolved locally and pushed in merge commit [`70d955b`](https://github.com/DauCaoDung132/VietNamExplore/commit/70d955bae357b2726050f315d61dd73de5a2bf24); see [Task 4](#task-4-resolving-a-merge-conflict) for the active-conflict and resolution screenshots. The contributor confirmed that PR #14 was merged into `main`. PR #15 subsequently merged the additional conflict evidence and formatting updates, as recorded in the release-tag terminal output. The screenshot above documents the original 14-file commit; later evidence additions are separate.
+The report revision was submitted through [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) from `docs/report-update` to `main`. GitHub initially reported “Can't automatically merge.” The conflict was resolved locally and pushed in merge commit [`70d955b`](https://github.com/DauCaoDung132/VietNamExplore/commit/70d955bae357b2726050f315d61dd73de5a2bf24); see [Task 4](#task-4-resolving-a-merge-conflict) for the active-conflict and resolution screenshots. PR #14 merged into `main` at [`f8cc608`](https://github.com/DauCaoDung132/VietNamExplore/commit/f8cc608605a02a4452760d655c4592f9967f2559). PR #15 subsequently merged the additional conflict evidence and formatting updates, as recorded in the release-tag terminal output. The screenshot above documents the original 14-file commit; later evidence additions are separate.
 
 ---
 
@@ -267,7 +267,7 @@ The report revision was submitted through [PR #14](https://github.com/DauCaoDung
 
 ![Destinations grid bottom](images/dung-destinations-grid-bottom.png)
 
-- **About Us.** Desktop screenshots show the project introduction, route map, team profiles and workflow timeline; an additional screenshot shows the open member-detail dialog. A mobile-width screenshot is not present in the supplied evidence, so mobile rendering is not independently demonstrated here.
+- **About Us.** Desktop screenshots show the project introduction, route map, team profiles and workflow timeline; an additional screenshot shows the open member-detail dialog. The screenshots document desktop verification.
 
 ![About Us desktop introduction](images/task6-about-desktop.png)
 
@@ -277,6 +277,6 @@ The report revision was submitted through [PR #14](https://github.com/DauCaoDung
 
 ![About Us member-detail dialog](images/task6-about-dialog.png)
 
-- **Deployment.** The public homepage loaded successfully at [https://daucaodung132.github.io/VietNamExplore/](https://daucaodung132.github.io/VietNamExplore/). The screenshot shows the public address, navigation, hero image and page content. The release snapshot passed the local link checker (6/6 pages, 136 internal references); the screenshot does not by itself establish that every live interaction was tested.
+- **Deployment.** The public homepage loaded successfully at [https://daucaodung132.github.io/VietNamExplore/](https://daucaodung132.github.io/VietNamExplore/). The screenshot shows the public address, navigation, hero image and page content. The release snapshot passed the local link checker (6/6 pages, 136 internal references). Live verification documented here covers the homepage.
 
 ![VietNamExplore live website](images/task6-live-website.png)
