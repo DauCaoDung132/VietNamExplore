@@ -3,11 +3,11 @@
 Website du lịch tĩnh giới thiệu địa điểm, ẩm thực, văn hóa và kinh nghiệm đi lại ở Việt Nam. Đây là sản phẩm thực hành **W07 – Version Control with Git & GitHub** của nhóm 6 thành viên.
 
 - **Repository:** [DauCaoDung132/VietNamExplore](https://github.com/DauCaoDung132/VietNamExplore)
-- **GitHub Pages:** URL dự kiến `https://daucaodung132.github.io/VietNamExplore/` hiện trả HTTP 404 (kiểm tra 25/11/2026); chưa phát hành.
+- **GitHub Pages:** [VietNamExplore Website](https://daucaodung132.github.io/VietNamExplore/) — đã triển khai và truy cập thành công ngày 29/11/2026.
 - **Báo cáo:** [docs/REPORT.md](docs/REPORT.md)
 - **Nhật ký thay đổi:** [CHANGELOG.md](CHANGELOG.md)
 - **Slide release/demo:** [docs/RELEASE_DEMO.html](docs/RELEASE_DEMO.html)
-- **Phiên bản:** chuẩn bị `v1.0.0`; chưa có tag/release trên GitHub.
+- **Phiên bản:** [v1.0.0](https://github.com/DauCaoDung132/VietNamExplore/releases/tag/v1.0.0) — phát hành ngày 29/11/2026.
 
 ## Các trang
 
@@ -25,11 +25,11 @@ Website du lịch tĩnh giới thiệu địa điểm, ẩm thực, văn hóa v�
 | # | Mã sinh viên | Họ tên | GitHub | Phân công |
 |---|---|---|---|---|
 | 1 | 25127373 | Nguyễn Nhật Thùy Khanh | [@Yuru2812](https://github.com/Yuru2812) | Trang chủ, quy ước giao diện, Project Overview |
-| 2 | 25127301 | Đậu Cao Dũng | [@DauCaoDung132](https://github.com/DauCaoDung132) | Địa điểm, branches, conflict |
+| 2 | 25127301 | Đậu Cao Dũng | [@DauCaoDung132](https://github.com/DauCaoDung132) | Địa điểm, khởi tạo repository, branches, conflict, cập nhật báo cáo, tạo tag, release và triển khai GitHub Pages |
 | 3 | 25127366 | Nguyễn Diệp Vĩnh Khang | [@KhangNguyendotcpp](https://github.com/KhangNguyendotcpp) | Ẩm thực, Pull Request/review, conflict |
 | 4 | 25127020 | Nguyễn Phi Bảo Bình | [@npbbinh2511-arch](https://github.com/npbbinh2511-arch) | Văn hóa, phối hợp Task 5 |
 | 5 | 25127427 | Trương Cẩm Tú Nga | [@tunnnga2605-png](https://github.com/tunnnga2605-png) | Kinh nghiệm, revert và kiểm thử liên kết |
-| 6 | 25127062 | Nguyễn Minh Huy | [@nmhuy1211](https://github.com/nmhuy1211) | Giới thiệu nhóm, release và GitHub Pages |
+| 6 | 25127062 | Nguyễn Minh Huy | [@nmhuy1211](https://github.com/nmhuy1211) | Giới thiệu nhóm, chuẩn bị tài liệu phát hành và công cụ kiểm tra liên kết |
 
 ## Công nghệ và cấu trúc
 
@@ -52,7 +52,7 @@ python tools/check_links.py
 python tools/check_links.py --base https://daucaodung132.github.io/VietNamExplore/
 ```
 
-Lệnh kiểm tra toàn site chỉ đạt khi cả sáu trang, tài liệu và liên kết nội bộ đã được hoàn thiện. URL Pages ở trên là URL dự kiến, không phải xác nhận rằng dịch vụ đã được bật.
+Trên Windows, nếu lệnh `python` không khả dụng, sử dụng `py` thay thế. Kiểm tra cục bộ tại commit phát hành `1b80a43` ngày 29/11/2026: **PASS — 6/6 trang và 136 tham chiếu nội bộ**. Lệnh có `--base` dùng để kiểm tra website trực tuyến; kết quả kiểm tra cục bộ không thay thế kiểm thử trực tuyến.
 
 ## Quy trình cộng tác
 
@@ -62,7 +62,7 @@ Lệnh kiểm tra toàn site chỉ đạt khi cả sáu trang, tài liệu và l
 
 ## Phát hành và báo cáo
 
-Các thay đổi Task 6 đang ở branch `feature/introduction`; chưa hợp nhất vào `main`. Các PR của nhóm #1, #3, #4 và #5 vẫn đang mở; tag `v1.0.0` chưa tồn tại và URL Pages hiện trả HTTP 404. Chỉ cập nhật trạng thái “đã phát hành” sau khi các PR được review/merge, website được triển khai và URL công khai được xác minh.
+Phiên bản [v1.0.0](https://github.com/DauCaoDung132/VietNamExplore/releases/tag/v1.0.0) được phát hành ngày **29/11/2026**, tại commit [`1b80a43`](https://github.com/DauCaoDung132/VietNamExplore/commit/1b80a43). GitHub Pages triển khai từ nhánh `main`, thư mục gốc (`/`), qua GitHub Actions và sử dụng HTTPS. Trang chủ công khai đã được mở thành công. Các minh chứng về Pull Request, review, merge conflict và revert được ghi trong báo cáo. Bản báo cáo được bổ sung minh chứng phát hành tại commit [`1e27d7c`](https://github.com/DauCaoDung132/VietNamExplore/commit/1e27d7c), sau khi tạo tag.
 
 Báo cáo Markdown chính thức nằm tại `docs/REPORT.md`; slide demo nằm tại `docs/RELEASE_DEMO.html`; ảnh minh chứng lưu trong `docs/images/`.
 
