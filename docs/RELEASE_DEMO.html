@@ -136,7 +136,7 @@
 <body>
   <header class="deck-header">
     <strong>VIETNAMEXPLORE · W07</strong>
-    <span>Release &amp; demo · Bản chuẩn bị, chưa phát hành</span>
+    <span>Release &amp; demo · v1.0.0 · 29/11/2026</span>
   </header>
 
   <main id="slides" aria-label="Slide trình bày VietNamExplore">
@@ -163,7 +163,7 @@
     </section>
 
     <section class="slide" id="slide-3" aria-labelledby="title-3" hidden>
-      <p class="eyebrow">Thành viên 6 · Giới thiệu &amp; phát hành</p>
+      <p class="eyebrow">Thành viên 6 · Giới thiệu &amp; chuẩn bị phát hành</p>
       <h2 id="title-3">Một hành trình, sáu thành viên</h2>
       <p class="lead">Trang About hiển thị hồ sơ thành viên, nhiệm vụ, file phụ trách và nội dung đóng góp; người xem có thể mở cửa sổ chi tiết bằng JavaScript.</p>
       <div class="slide-grid">
@@ -186,27 +186,27 @@
     </section>
 
     <section class="slide" id="slide-5" aria-labelledby="title-5" hidden>
-      <p class="eyebrow">Tình trạng xác minh · 25/11/2026</p>
-      <h2 id="title-5">Mã đã chuẩn bị; release chưa được công bố</h2>
+      <p class="eyebrow">Tình trạng xác minh · 29/11/2026</p>
+      <h2 id="title-5">Phiên bản v1.0.0 đã được phát hành</h2>
       <ul class="status-list">
         <li>Nhánh <code>feature/introduction</code> đã có commit <code>cb39ba9</code>.</li>
-        <li class="pending">Các PR nhóm #1, #3, #4 và #5 đang mở; nội dung trang của nhóm chưa hợp nhất vào <code>main</code>.</li>
-        <li class="blocked">Chưa có tag <code>v1.0.0</code>; URL GitHub Pages hiện trả HTTP 404.</li>
-        <li class="pending">Cả sáu trang HTML trên <code>main</code> hiện còn trống; các PR nội dung cần được review/merge trước demo toàn site.</li>
+        <li>Các trang của nhóm đã được hợp nhất vào <code>main</code>.</li>
+        <li>Tag <code>v1.0.0</code> trỏ đến commit <code>1b80a43</code>; <a href="https://github.com/DauCaoDung132/VietNamExplore/releases/tag/v1.0.0">GitHub Release</a> đã được công bố.</li>
+        <li><a href="https://daucaodung132.github.io/VietNamExplore/">GitHub Pages</a> đã triển khai thành công. Kiểm tra cục bộ: 6/6 trang, 136 tham chiếu nội bộ, PASS.</li>
       </ul>
     </section>
 
     <section class="slide" id="slide-6" aria-labelledby="title-6" hidden>
-      <p class="eyebrow">Checklist trước khi phát hành</p>
-      <h2 id="title-6">Chỉ gắn v1.0.0 sau khi đã xác minh</h2>
+      <p class="eyebrow">Kết quả phát hành</p>
+      <h2 id="title-6">Quy trình phát hành đã hoàn thành</h2>
       <ol class="status-list">
-        <li>Review và merge các PR; bảo đảm các trang chính có nội dung.</li>
-        <li>Chạy <code>python tools/check_links.py</code> và sửa lỗi.</li>
-        <li>Merge release candidate vào <code>main</code>; tạo và push tag <code>v1.0.0</code>.</li>
-        <li>Bật GitHub Pages, kiểm tra URL công khai và chạy link checker với <code>--base</code>.</li>
-        <li>Lưu ảnh minh chứng vào <code>docs/images/</code>; cập nhật README, CHANGELOG và báo cáo.</li>
+        <li>Đã review và merge các PR nội dung; sáu trang chính đã có nội dung.</li>
+        <li>Đã chạy <code>py tools/check_links.py</code> trên Windows: PASS.</li>
+        <li>Đã tạo và push tag <code>v1.0.0</code> và công bố GitHub Release.</li>
+        <li>Đã bật GitHub Pages từ <code>main</code> và mở website qua URL công khai.</li>
+        <li>Đã lưu ảnh minh chứng vào <code>docs/images/</code> và cập nhật README, CHANGELOG, báo cáo.</li>
       </ol>
-      <p class="lead">Không ghi “đã phát hành” cho tới khi tag và deployment hoạt động thật.</p>
+      <p class="lead">Nguyễn Minh Huy chuẩn bị tài liệu phát hành; Đậu Cao Dũng thực hiện tạo tag, công bố release và triển khai website.</p>
     </section>
   </main>
 
