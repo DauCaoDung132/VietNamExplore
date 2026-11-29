@@ -1,13 +1,13 @@
 (function () {
   'use strict';
 
-  // Leave Pages and tag URLs blank until the group confirms they are live.
+  // Official release and deployment URLs.
   var CONFIG = {
     version: 'v1.0.0',
     repoUrl: 'https://github.com/DauCaoDung132/VietNamExplore',
-    pagesUrl: '',
+    pagesUrl: 'https://daucaodung132.github.io/VietNamExplore/',
     reportUrl: 'https://github.com/DauCaoDung132/VietNamExplore/blob/main/docs/REPORT.md',
-    tagUrl: ''
+    tagUrl: 'https://github.com/DauCaoDung132/VietNamExplore/releases/tag/v1.0.0'
   };
 
   // Fill each name and GitHub handle with the member's confirmed details.
@@ -31,8 +31,8 @@
       pageLabel: 'Địa điểm',
       files: ['destinations.html', 'assets/css/destinations.css', 'assets/js/destinations.js'],
       code: 'Phụ trách các thẻ địa điểm, hình ảnh, mô tả và bộ lọc Bắc – Trung – Nam.',
-      git: 'Phối hợp tạo và giải quyết merge conflict trên index.html trong Task 4.',
-      report: 'Ghi nhận nhánh làm việc và phần thực hành conflict.'
+      git: 'Thực hiện merge conflict trong báo cáo, tạo và push tag v1.0.0, công bố GitHub Release và triển khai GitHub Pages.',
+      report: 'Ghi nhận nhánh làm việc, xử lý conflict và minh chứng phát hành, triển khai.'
     },
     {
       name: 'Nguyễn Diệp Vĩnh Khang',
@@ -75,7 +75,7 @@
       pageLabel: 'Giới thiệu',
       files: ['about.html', 'assets/css/about.css', 'assets/js/about.js'],
       code: 'Phụ trách trang giới thiệu nhóm, dự án, công nghệ và cửa sổ chi tiết thành viên; kiểm tra bố cục responsive.',
-      git: 'Điều phối chuẩn bị README.md, CHANGELOG.md, tag v1.0.0, GitHub Pages và kiểm tra liên kết công khai.',
+      git: 'Chuẩn bị README.md, CHANGELOG.md, công cụ kiểm tra liên kết và tài liệu release/demo.',
       report: 'Tổng hợp Task 6, kết quả cuối cùng và nội dung slide release/demo.'
     }
   ];
@@ -360,7 +360,7 @@
       ['Mở website (GitHub Pages)', CONFIG.pagesUrl],
       ['Xem mã nguồn', CONFIG.repoUrl],
       ['Đọc báo cáo', CONFIG.reportUrl],
-      ['Xem tag ' + CONFIG.version, CONFIG.tagUrl]
+      ['Xem bản phát hành ' + CONFIG.version, CONFIG.tagUrl]
     ];
 
     links.forEach(function (item) {
