@@ -17,15 +17,16 @@ The website consists of **06 interconnected HTML pages** built with semantic HTM
 | No. | Full Name & Student ID | GitHub Account | Assigned Page & Responsibilities |
 | :-: | :--- | :--- | :--- |
 | 1 | `Nguyễn Nhật Thùy Khanh - 25127373` | `Yuru2812` (`Yu`) | Home page (`index.html`), shared layout & styles (`style.css`, `DESIGN_GUIDE.md`), Project Overview |
-| 2 | `Đậu Cao Dũng - 25127301` | `DauCaoDung132` | Destinations page (`destinations.html`), initial repository setup, Branch & Merge Conflict tasks (Task 2, Task 4) |
+| 2 | `Đậu Cao Dũng - 25127301` | `DauCaoDung132` | Destinations page (`destinations.html`), initial repository setup, Branch & Merge Conflict tasks (Task 2, Task 4); release and deployment execution (Task 6) |
 | 3 | `Nguyễn Diệp Vĩnh Khang - 25127366` | `KhangNguyendotcpp` (`Khangnguyendotcpp`) | Cuisine page (`food.html`), Pull Request reviews & Merge Conflict resolution (Task 3, Task 4) |
 | 4 | `Nguyễn Phi Bảo Bình - 25127020` | `npbbinh2511-arch` (`NGUYEN PHI BAO BINH`) | Culture page (`culture.html`), faulty navigation commit scenario (Task 5) |
 | 5 | `Trương Cẩm Tú Nga - 25127427` | `tunnnga2605-png` | Travel Tips page (`tips.html`), `git revert` recovery & cross-page link testing (Task 5) |
-| 6 | `Nguyễn Minh Huy - 25127062` | `nmhuy1211` (`Minh Huy`) | About Us page (`about.html`), `v1.0.0` release tag & GitHub Pages deployment (Task 6) |
+| 6 | `Nguyễn Minh Huy - 25127062` | `nmhuy1211` (`Minh Huy`) | About Us page (`about.html`), release preparation and documentation (Task 6) |
 
 ### Project Links
 - **GitHub Repository**: [https://github.com/DauCaoDung132/VietNamExplore](https://github.com/DauCaoDung132/VietNamExplore)
-- **GitHub Pages** — Deployment pending. The [planned site URL](https://daucaodung132.github.io/VietNamExplore/) is listed for release verification.
+- **GitHub Pages**: [https://daucaodung132.github.io/VietNamExplore/](https://daucaodung132.github.io/VietNamExplore/) — deployed successfully on 29 November 2026.
+- **Release**: [VietNamExplore v1.0.0](https://github.com/DauCaoDung132/VietNamExplore/releases/tag/v1.0.0).
 
 ![VietNamExplore Home Page](images/home-page.jpg)
 
@@ -36,7 +37,7 @@ The website consists of **06 interconnected HTML pages** built with semantic HTM
 | Member | Assigned Tasks | Contributions | Evidence |
 | :--- | :--- | :--- | :--- |
 | **Nguyễn Nhật Thùy Khanh**<br>`Yuru2812` | Task 1, Task 2, Task 3, Task 7 | Built the shared base stylesheet `assets/css/style.css` and layout documentation `docs/DESIGN_GUIDE.md`; created 3 watercolor banner illustrations and implemented the Home page (`index.html`, `assets/css/home.css`, `assets/js/home.js`) with an animated 3-slide carousel and responsive layout; initialized `docs/REPORT.md` and authored the Project Overview section. | Branch: [`feature/home`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/home)<br>Commits: [`a2aeed3`](https://github.com/DauCaoDung132/VietNamExplore/commit/a2aeed33611537636908d3b9c328fb80d8834a91), [`1e338e4`](https://github.com/DauCaoDung132/VietNamExplore/commit/1e338e4c871ce925bad995d579e2666fc870c6e7), [`d340845`](https://github.com/DauCaoDung132/VietNamExplore/commit/d340845c3e1031a780f3146f8be5493511e69334), [`aecfae2`](https://github.com/DauCaoDung132/VietNamExplore/commit/aecfae29b7880ac53465b170d94534f42c16c596), [`7de83e3`](https://github.com/DauCaoDung132/VietNamExplore/commit/7de83e3e897bd3d9d61caa8ac3886d6a351134ae)<br>PRs: [PR #2](https://github.com/DauCaoDung132/VietNamExplore/pull/2), [PR #3](https://github.com/DauCaoDung132/VietNamExplore/pull/3) |
-| **Đậu Cao Dũng**<br>`DauCaoDung132` | Task 1, Task 2, Task 3, Task 4, Task 7 | Initialized the repository, built the Destinations page with responsive layout, slideshow, regional filtering, search and location details, reviewed and merged Travel Tips PR #5, revised the English project report with 13 personal evidence images, and resolved the report merge conflict on PR #14. | Branches — [`feature/destinations-html`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-html), [`feature/destinations-css`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-css), [`feature/destinations-js`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-js)<br>Commits — [`56081cb`](https://github.com/DauCaoDung132/VietNamExplore/commit/56081cb7b242affd4e6a27952d9838f08aa24d4a), [`8d3b949`](https://github.com/DauCaoDung132/VietNamExplore/commit/8d3b94987d96a1ab70a7ed4dc288a6aad20f928c), [`cb345a3`](https://github.com/DauCaoDung132/VietNamExplore/commit/cb345a3cc68ad61b111f41ff00ee4739ed49afe9)<br>Documentation — [`docs/report-update`](https://github.com/DauCaoDung132/VietNamExplore/tree/docs/report-update), [`b10ca75`](https://github.com/DauCaoDung132/VietNamExplore/commit/b10ca751f4891f76ff87ec25b4bef77ff59513fe)<br>PRs — [Review and merge of PR #5](https://github.com/DauCaoDung132/VietNamExplore/pull/5), [PR #9](https://github.com/DauCaoDung132/VietNamExplore/pull/9), [PR #10](https://github.com/DauCaoDung132/VietNamExplore/pull/10), [PR #11](https://github.com/DauCaoDung132/VietNamExplore/pull/11), [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14)<br>Conflict resolution — [`70d955b`](https://github.com/DauCaoDung132/VietNamExplore/commit/70d955bae357b2726050f315d61dd73de5a2bf24) |
+| **Đậu Cao Dũng**<br>`DauCaoDung132` | Task 1, Task 2, Task 3, Task 4, Task 6, Task 7 | Initialized the repository, built the Destinations page with responsive layout, slideshow, regional filtering, search and location details, reviewed and merged Travel Tips PR #5, revised the English project report with 13 personal evidence images, and resolved the report merge conflict on PR #14; created and pushed the release tag, published the GitHub Release and deployed GitHub Pages. | Branches — [`feature/destinations-html`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-html), [`feature/destinations-css`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-css), [`feature/destinations-js`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/destinations-js)<br>Commits — [`56081cb`](https://github.com/DauCaoDung132/VietNamExplore/commit/56081cb7b242affd4e6a27952d9838f08aa24d4a), [`8d3b949`](https://github.com/DauCaoDung132/VietNamExplore/commit/8d3b94987d96a1ab70a7ed4dc288a6aad20f928c), [`cb345a3`](https://github.com/DauCaoDung132/VietNamExplore/commit/cb345a3cc68ad61b111f41ff00ee4739ed49afe9)<br>Documentation — [`docs/report-update`](https://github.com/DauCaoDung132/VietNamExplore/tree/docs/report-update), [`b10ca75`](https://github.com/DauCaoDung132/VietNamExplore/commit/b10ca751f4891f76ff87ec25b4bef77ff59513fe)<br>PRs — [Review and merge of PR #5](https://github.com/DauCaoDung132/VietNamExplore/pull/5), [PR #9](https://github.com/DauCaoDung132/VietNamExplore/pull/9), [PR #10](https://github.com/DauCaoDung132/VietNamExplore/pull/10), [PR #11](https://github.com/DauCaoDung132/VietNamExplore/pull/11), [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14)<br>Conflict resolution — [`70d955b`](https://github.com/DauCaoDung132/VietNamExplore/commit/70d955bae357b2726050f315d61dd73de5a2bf24)<br>Release and deployment — [Task 6](#task-6-preparing-a-release-and-deploying-the-website) |
 | **Nguyễn Diệp Vĩnh Khang**<br>`KhangNguyendotcpp` | Task 1, Task 2, Task 3, Task 4, Task 7 | Built and tested the Cuisine page, reviewed the Home slideshow and resolved the report conflict on PR #3. | Branch — [`feature/food`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/food)<br>Commits — [`0dec74f`](https://github.com/DauCaoDung132/VietNamExplore/commit/0dec74f4350361953ba46d4710a4e68ccaf6fb42), [`0fcc56a`](https://github.com/DauCaoDung132/VietNamExplore/commit/0fcc56a7398ed4eec35b7528f4be79e5167fce0e), [`521d862`](https://github.com/DauCaoDung132/VietNamExplore/commit/521d862578287fbd16b7d42af77e028d574078e5)<br>Evidence — [PR #8](https://github.com/DauCaoDung132/VietNamExplore/pull/8), [slideshow retest](https://github.com/DauCaoDung132/VietNamExplore/pull/3#pullrequestreview-6083871232), [conflict evidence](#task-4-resolving-a-merge-conflict) |
 | **Nguyễn Phi Bảo Bình**<br>`npbbinh2511-arch` | Task 1, Task 2, Task 3, Task 5, Task 7 | Developed the Culture page (`culture.html`, `assets/css/culture.css`, `assets/js/culture.js`, 3 watercolor illustrations in `assets/images/culture/`) covering festivals, traditional attire, and customs with interactive toggles; merged Khang's [PR #8](https://github.com/DauCaoDung132/VietNamExplore/pull/8) (`feature/food` → `main`); created the deliberate broken navigation link for the revert exercise | Branch: [`feature/culture`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/culture)<br>Commits: [`cd068c3`](https://github.com/DauCaoDung132/VietNamExplore/commit/cd068c338c80c728d13930938eb0bfde4762d6ff), [`0e7f3d3`](https://github.com/DauCaoDung132/VietNamExplore/commit/0e7f3d35314069105d5bbd40786742f41031a5fa), [`9e43f28`](https://github.com/DauCaoDung132/VietNamExplore/commit/9e43f287ba54dd76cb56bda31043d4720319efcf), [`b785236`](https://github.com/DauCaoDung132/VietNamExplore/commit/b7852364e34e891033cb8e41e4bb1eb47fc0fac8), [`4870437`](https://github.com/DauCaoDung132/VietNamExplore/commit/4870437167e8203e6dca54333a023dbc25466b1c), [`2bcc791`](https://github.com/DauCaoDung132/VietNamExplore/commit/2bcc791ac1858584e0f1a3ccf2cfda4102540e3c), [`d5b8265`](https://github.com/DauCaoDung132/VietNamExplore/commit/d5b82659f53006a7493a0302e40de2e502493b09)<br>PRs: [PR #4](https://github.com/DauCaoDung132/VietNamExplore/pull/4), merged [PR #8](https://github.com/DauCaoDung132/VietNamExplore/pull/8) ([`64504c5`](https://github.com/DauCaoDung132/VietNamExplore/commit/64504c590447c35781cbbff25d5a3dbd98e023fa))<br>Task 5 — [`2bcc791`](https://github.com/DauCaoDung132/VietNamExplore/commit/2bcc791ac1858584e0f1a3ccf2cfda4102540e3c) |
 | **Trương Cẩm Tú Nga** (`tunnnga2605-png`, 25127427) | Tasks 1, 2, 3, 5, 7 | Built the Travel Tips page with `tips.html`, `assets/css/tips.css`, `assets/js/tips.js` and four illustrations in `assets/images/tips/`; reviewed PR #4, reverted the faulty link for Task 5, and tested features and links. | Branch [`feature/tips`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/tips); PR [#5](https://github.com/DauCaoDung132/VietNamExplore/pull/5) (commits `bb92a39`, `c1981c6`, `b3a583a`); review PR [#4](https://github.com/DauCaoDung132/VietNamExplore/pull/4); revert commit [`8fa3911`](https://github.com/DauCaoDung132/VietNamExplore/commit/8fa3911). |
@@ -88,7 +89,7 @@ The team used feature branches for each page and submitted changes through pull 
 | Travel Tips | [`feature/tips`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/tips) |
 | About | [`feature/introduction`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/introduction) |
 
-The supplied repository snapshot contains eight page feature branches. A separate documentation branch, [`docs/report-update`](https://github.com/DauCaoDung132/VietNamExplore/tree/docs/report-update), was subsequently created and pushed for the report revision. Đậu Cao Dũng used separate HTML, CSS and JavaScript branches for Destinations.
+The supplied repository snapshot contains eight page feature branches. A separate documentation branch, [`docs/report-update`](https://github.com/DauCaoDung132/VietNamExplore/tree/docs/report-update), was subsequently created and pushed for the report revision. Đậu Cao Dũng used separate HTML, CSS and JavaScript branches for Destinations. The later documentation branch [`docs/report-evidence`](https://github.com/DauCaoDung132/VietNamExplore/tree/docs/report-evidence) was merged through PR #15.
 
 ![Repository branch](images/dung-repository-branch.png)
 
@@ -127,7 +128,7 @@ PRs #9, #10 and #11 were merged into `main` at `4af6d98`, `5b01077` and `b436b71
 ![Pr5 review](images/dung-pr5-review.png)
 
 - **Result.** As of 28 November 2026, ten PRs had merged into `main`. Five PRs had verified submitted reviews (#3, #4, #9, #10 and #11). All five of those reviewed PRs had merged. [Pull request history](https://github.com/DauCaoDung132/VietNamExplore/pulls?q=is%3Apr).
-- **Documentation PR.** [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was opened for the report revision; its merge conflict was resolved and pushed (see Task 4). Final merge into `main` remains unverified.
+- **Documentation PR.** [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was opened for the report revision; its merge conflict was resolved and pushed (see Task 4). The contributor confirmed that PR #14 was merged into `main`. The subsequent [PR #15](https://github.com/DauCaoDung132/VietNamExplore/pull/15) added conflict evidence and refined report formatting; its merge is recorded at [`1b80a43`](https://github.com/DauCaoDung132/VietNamExplore/commit/1b80a43).
 - **Slide material.** [PR and review evidence](MEMBER_3_REVIEW.html).
 
 ---
@@ -153,7 +154,7 @@ PRs #9, #10 and #11 were merged into `main` at `4af6d98`, `5b01077` and `b436b71
 
 ![Conflict resolution, merge commit and successful push](images/dung-report-conflict-resolved.png)
 
-*The screenshots demonstrate both an active conflict and its local resolution and push. They do not independently establish that [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was merged into `main`.*
+*The screenshots demonstrate both an active conflict and its local resolution and push. The contributor confirmed the merge; these screenshots alone do not independently establish that [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) was merged into `main`.*
 
 ---
 
@@ -188,17 +189,41 @@ PRs #9, #10 and #11 were merged into `main` at `4af6d98`, `5b01077` and `b436b71
 ### Task 6. Preparing a Release and Deploying the Website
 
 - **Work completed**:
-  - Implemented `about.html`, `assets/css/about.css`, and `assets/js/about.js` with six member profiles, project/technology introduction, responsive layout, an interactive route map, and member-detail dialog with keyboard navigation.
-  - Updated `README.md` and `CHANGELOG.md`; added `tools/check_links.py` and the release/demo slides at `docs/RELEASE_DEMO.html`.
-  - Improved dialog accessibility by preserving focus when navigation reaches a disabled boundary button; non-HTML files in the dialog are shown as code labels rather than links.
+  - **Nguyễn Minh Huy:** Implemented `about.html`, `assets/css/about.css`, and `assets/js/about.js` with six member profiles, project introduction, responsive layout, interactive route map, and member-detail dialog. Prepared release documentation, `tools/check_links.py` and `docs/RELEASE_DEMO.html`.
+  - **Đậu Cao Dũng:** Synchronized `main`, ran `py tools/check_links.py` (6/6 pages and 136 internal references, PASS), created the annotated tag `v1.0.0`, pushed it to GitHub, published the release, and configured GitHub Pages on 29 November 2026.
+- **Release commands**:
+
+  ```bash
+  git tag -a v1.0.0 -m "VietNamExplore version 1.0.0"
+  git push origin v1.0.0
+  git tag -n
+  git show --no-patch v1.0.0
+  ```
+
 - **Evidence**:
   - Feature branch and merged PR: [`feature/introduction`](https://github.com/DauCaoDung132/VietNamExplore/tree/feature/introduction), [PR #6](https://github.com/DauCaoDung132/VietNamExplore/pull/6).
-  - Local checks: `node --check assets/js/about.js` and `git diff --check`.
-  - Browser check: focus remains inside the dialog at both navigation boundaries, Escape closes it, and only the HTML file is a link; CSS/JS files render as code.
-  - Screenshots for desktop/mobile and the open dialog still need to be added to `docs/images/`.
-- **Release status**:
-  - PR #6 has merged into `main`. As of 28 November 2026, no release tag `v1.0.0` was listed and GitHub Pages deployment was pending.
-  - The integrated branch passed the six-page local link check. Release and public URL evidence can be added after deployment.
+  - Tag creation, successful push and link checker result:
+
+    ![Terminal output for annotated tag and successful verification](images/task6-git-tag-terminal.png)
+
+  - [GitHub tag](https://github.com/DauCaoDung132/VietNamExplore/tags) `v1.0.0` points to commit [`1b80a43`](https://github.com/DauCaoDung132/VietNamExplore/commit/1b80a43).
+
+    ![GitHub tag v1.0.0](images/task6-git-tag-github.png)
+
+  - [GitHub Release](https://github.com/DauCaoDung132/VietNamExplore/releases/tag/v1.0.0) was published with release notes, verification results and automatically generated ZIP and TAR.GZ source archives.
+
+    ![Published GitHub release](images/task6-github-release.png)
+
+  - GitHub Pages was configured to deploy from `main`, `/ (root)`, with HTTPS enforced. The `pages build and deployment` workflow completed successfully (47 seconds in the supplied Actions screenshot).
+
+    ![Successful GitHub Actions deployment](images/task6-deployment-actions.png)
+
+    ![GitHub Pages live URL and publishing settings](images/task6-github-pages.png)
+
+- **Result**:
+  - Version `v1.0.0` was published on 29 November 2026 at release commit `1b80a43`, which includes merged PR #15.
+  - The website is available at [https://daucaodung132.github.io/VietNamExplore/](https://daucaodung132.github.io/VietNamExplore/). The live homepage screenshot in Verification confirms public access.
+  - The report evidence added after tagging is a documentation update; it does not change the tagged release snapshot.
 
 ---
 
@@ -224,13 +249,13 @@ On 28 November 2026, Đậu Cao Dũng committed an English report revision and 1
 
 *Evidence: the terminal screenshot shows the staged diff summary, commit hash and author, successful push to GitHub, and clean working tree.*
 
-The report revision was submitted through [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) from `docs/report-update` to `main`. GitHub initially reported “Can't automatically merge.” The conflict was resolved locally and pushed in merge commit [`70d955b`](https://github.com/DauCaoDung132/VietNamExplore/commit/70d955bae357b2726050f315d61dd73de5a2bf24); see [Task 4](#task-4-resolving-a-merge-conflict) for the active-conflict and resolution screenshots. The final GitHub merge of PR #14 into `main` is not confirmed by the supplied evidence. The screenshot above documents the original 14-file commit; later evidence additions are separate.
+The report revision was submitted through [PR #14](https://github.com/DauCaoDung132/VietNamExplore/pull/14) from `docs/report-update` to `main`. GitHub initially reported “Can't automatically merge.” The conflict was resolved locally and pushed in merge commit [`70d955b`](https://github.com/DauCaoDung132/VietNamExplore/commit/70d955bae357b2726050f315d61dd73de5a2bf24); see [Task 4](#task-4-resolving-a-merge-conflict) for the active-conflict and resolution screenshots. The contributor confirmed that PR #14 was merged into `main`. PR #15 subsequently merged the additional conflict evidence and formatting updates, as recorded in the release-tag terminal output. The screenshot above documents the original 14-file commit; later evidence additions are separate.
 
 ---
 
 ## 4. Verification
 
-- **Full website.** `python tools/check_links.py` checked all six pages and 136 internal references with no errors on the integrated branch. This check was rerun successfully against the supplied snapshot at `955a9bd`.
+- **Full website.** `python tools/check_links.py` checked all six pages and 136 internal references with no errors on the integrated branch. This check was rerun successfully against the supplied snapshot at `955a9bd` and again on the release commit `1b80a43` using `py tools/check_links.py`.
 - **Cuisine page.** Chrome checks at 1440, 768 and 390 px verified the three-, two- and one-column layouts, seven local photos, and six navigation links pointing to repository files. Each region showed two expected dishes and updated the description and count. The “All” option restored all six dishes. Arrow-key selection worked and all six dishes remained readable with JavaScript disabled. [Desktop evidence](images/tv3-food-desktop.jpg) · [Mobile evidence](images/tv3-food-mobile.jpg).
 - **Travel Tips.** [Desktop screenshot](images/member5-tips-desktop.png) · [Mobile screenshot](images/member5-tips-mobile.png).
 
@@ -242,4 +267,16 @@ The report revision was submitted through [PR #14](https://github.com/DauCaoDung
 
 ![Destinations grid bottom](images/dung-destinations-grid-bottom.png)
 
-- **Deployment.** Public link verification remains pending until GitHub Pages is available.
+- **About Us.** Desktop screenshots show the project introduction, route map, team profiles and workflow timeline; an additional screenshot shows the open member-detail dialog. A mobile-width screenshot is not present in the supplied evidence, so mobile rendering is not independently demonstrated here.
+
+![About Us desktop introduction](images/task6-about-desktop.png)
+
+![About Us team profiles](images/task6-about-team.png)
+
+![About Us workflow and release section](images/task6-about-workflow.png)
+
+![About Us member-detail dialog](images/task6-about-dialog.png)
+
+- **Deployment.** The public homepage loaded successfully at [https://daucaodung132.github.io/VietNamExplore/](https://daucaodung132.github.io/VietNamExplore/). The screenshot shows the public address, navigation, hero image and page content. The release snapshot passed the local link checker (6/6 pages, 136 internal references); the screenshot does not by itself establish that every live interaction was tested.
+
+![VietNamExplore live website](images/task6-live-website.png)
